@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>asrob coffee</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Asrob<span>coffee</span></a>
+      <div class="navbar-nav">
+        <a href="#about">Tentang</a>
+        <a href="#product">Produk</a>
+        <a href="#shop">Cafe</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a id="menu"><i class="bi bi-list"></i></a>
+      </div>
+    </nav>
+    <section class="jumbo">
+      <div class="left">
+        <h1>rasa cafe harga warung kopi</h1>
+        <p>
+          Hitam legam rupamu membuatku tetap terjaga ditengah malam yang gelap
+          gulita mengampu tugas negara ataupun menyendiri menghadap sang
+          pencipta
+        </p>
+        <div class="cta">
+          <a href="#contact"><button class="primary">pesan sekarang</button></a>
+          <a href="#about"> <button class="secondary">tentang kami</button></a>
+        </div>
+      </div>
+      <div class="right">
+        <img src="./image/jumbo_cup.png" alt="coffee cup" />
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="left">
+        <img src="./image/about_coffee.jpg" alt="black coffee" />
+        <div class="frame"></div>
+      </div>
+      <div class="right">
+        <div class="content">
+          <h2>tentang kami</h2>
+          <p>
+            Asrob Kopi Robusta menawarkan kopi berkualitas tinggi dari biji
+            robusta pilihan, dengan harga terjangkau. Diproses menggunakan mesin
+            canggih lalu dikemas dengan rapi dan aman. Tersedia dalam varian
+            medium, dark, dan premium petik merah menghadirkan kelezatan kopi
+            yang aman untuk lambung Anda. Nikmati keharuman dan cita rasa khas
+            yang memikat dalam setiap tegukan.
+          </p>
+          <a href="#product"> <button class="primary">lihat produk</button></a>
+        </div>
+      </div>
+    </section>
+    <section class="product" id="product">
+      <h2>produk</h2>
+      <div class="container">
+        <div class="item">
+          <img src="./image/product_medium.png" alt="" />
+          <h4>medium coffee</h4>
+          <span>Rp 21.000</span>
+        </div>
+        <div class="item">
+          <img src="./image/product_dark.png" alt="" />
+          <h4>dark coffee</h4>
+          <span>Rp 21.000</span>
+        </div>
+        <div class="item">
+          <img src="./image/product_dampit.png" alt="" />
+          <h4>premium dampit</h4>
+          <span>Rp 23.000</span>
+        </div>
+      </div>
+      <p class="caption">
+        * harga diatas merupakan harga kemasan untuk berat 200gr, tersedia
+        ukuran 500gr dan 1kg.<br />
+        untuk pemesanan silakan mengisi form dibawah atau hubungi contact person
+      </p>
+      <!-- <img src="./image/biji_kopi.png" alt="" class="effect" /> -->
+    </section>
+    <section class="shop" id="shop">
+      <div class="left">
+        <h2>asrob cafe</h2>
+        <p>
+          Sebuah cafe yang sederhana dipinggiran kota berhawa sejuk. Selain
+          olahan kopi yang berkualitas, kami juga menyajikan berbagai jenis
+          minuman seperti wedang jahe, jus segar, serta hidangan mie dan bakso
+          yang lezat dengan harga yang ramah dikantong. Tempat ini cocok untuk
+          berkumpul dengan teman, berdiskusi, dan menikmati momen santai dalam
+          suasana yang ramah membuat anda betah berlama lama disini.
+        </p>
+        <div class="list">
+          <li><i class="bi bi-clock"></i><span>08.00 - 23.30</span></li>
+          <li>
+            <i class="bi bi-map"></i
+            ><span
+              >Jl. Sunan Prapen No.46, Sekarkurung, Kebomas, Gresik, Jawa Timur
+              (dekat masjid sekarkurung)</span
+            >
+          </li>
+          <li><i class="bi bi-star"></i><span>5.0/5.0 (9)</span></li>
+        </div>
+        <a href="https://maps.app.goo.gl/VriVgqwGPvNpJbKF8">
+          <button class="primary">lihat maps</button></a
+        >
+      </div>
+      <div class="right">
+        <img src="./image/shop_medium.jpg" alt="" class="med" />
+        <img src="./image/shop_big.jpg" alt="" class="big" />
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="left">
+        <form>
+          <label for="name">nama</label>
+          <input type="text" id="name" name="name" />
+          <label for="phone">nomor HP</label>
+          <input type="text" id="phone" name="phone" />
+          <label for="message">pesan</label>
+          <textarea name="message" id="message"></textarea>
+          <button class="primary" type="submit">kirim</button>
+        </form>
+      </div>
+      <div class="right">
+        <h3>hubungi kami</h3>
+        <p>
+          Tetap terhubung dengan follow akun media sosial kami untuk mendapatkan
+          informasi terbaru tentang asrob coffee dan promo menarik di coffe shop
+          kami. anda dapat memesan produk kami melalui nomor WhatsApp yang
+          tertera kami juga sangat terbuka terhadap kritik dan saran kepada
+          produk kami
+        </p>
+        <div class="list">
+          <li>
+            <i class="bi bi-map"></i
+            ><span>Jl. Sunan Prapen Gg 4 No.99 , klangonan, Gresik</span>
+          </li>
+          <li><i class="bi bi-whatsapp"></i><span>08x1-4xx3-xxxx</span></li>
+
+          <li><i class="bi bi-instagram"></i><span>@asrob_coffee</span></li>
+          <li><i class="bi bi-facebook"></i><span>Asrob coffee</span></li>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="menu">
+        <h4>menu</h4>
+        <ul>
+          <li>beranda</li>
+          <li>tentang</li>
+          <li>produk</li>
+          <li>testimoni</li>
+          <li>blog</li>
+        </ul>
+      </div>
+      <div class="lokasi">
+        <h4>lokasi</h4>
+        <h6>rumah produksi</h6>
+        <span>Jl. Sunan Prapen Gg 4 No.99 , klangonan, Gresik</span>
+        <h6>asrob cafe</h6>
+        <span
+          >Jl. Sunan Prapen No.46, Sekarkurung, Kebomas, Gresik, Jawa Timur
+          (dekat masjid sekarkurung)</span
+        >
+      </div>
+      <div class="medsos">
+        <h4>media sosial</h4>
+        <div class="icon">
+          <i class="bi bi-whatsapp"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-facebook"></i>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
